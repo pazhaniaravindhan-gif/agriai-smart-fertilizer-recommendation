@@ -1,0 +1,6 @@
+{
+  "name": "AgriAI – Smart Fertilizer Recommendation",
+  "description": "AI-powered data-driven fertilizer recommendations based on soil test values, crop type, growth stage, farm area, and weather conditions with explainable agronomic insights.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
